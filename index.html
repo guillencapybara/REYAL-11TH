@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4e5">
+  <meta name="description" content="Eleven months of us — a little world made with love for Shane Rose.">
+  <meta property="og:title" content="11 Months of Us ♡">
+  <meta property="og:description" content="A little world made with love, just for you.">
+  <meta property="og:image" content="assets/beach-memory.jpg">
+  <title>11 Months of Us ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+  <div class="intro-screen" id="introScreen" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="intro-sun"></div><div class="intro-tulips" aria-hidden="true"><svg class="tulip-bouquet" viewBox="0 0 190 230" role="img" aria-label="A bouquet of pink and yellow tulips">
+  <defs>
+    <linearGradient id="pinkPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0e8"/><stop offset=".48" stop-color="#f48eaa"/><stop offset="1" stop-color="#c94f76"/></linearGradient>
+    <linearGradient id="pinkLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0df"/><stop offset=".55" stop-color="#f6a8b9"/><stop offset="1" stop-color="#db6688"/></linearGradient>
+    <linearGradient id="goldPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5bd"/><stop offset=".55" stop-color="#f8d16c"/><stop offset="1" stop-color="#d9a33c"/></linearGradient>
+    <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9c98a"/><stop offset="1" stop-color="#527b58"/></linearGradient>
+  </defs>
+  <g class="tulip-stems" fill="none" stroke="#6f9b70" stroke-width="4" stroke-linecap="round"><path d="M93 213 Q82 145 48 78"/><path d="M94 214 Q105 143 139 69"/><path d="M94 214 Q94 139 94 49"/></g>
+  <g class="tulip-leaves" fill="url(#leafGreen)"><path d="M91 190 Q35 184 28 132 Q72 139 91 190Z"/><path d="M98 178 Q147 169 160 119 Q119 129 98 178Z"/><path d="M89 205 Q53 211 47 181 Q75 180 89 205Z"/></g>
+  <g class="tulip-head tulip-head-left"><path fill="url(#pinkPetal)" d="M20 91 Q15 48 35 37 Q43 53 49 38 Q64 51 70 35 Q86 57 77 91 Q61 111 48 105 Q32 111 20 91Z"/><path fill="url(#pinkLight)" d="M34 91 Q29 55 44 43 Q48 67 53 88 Q57 57 68 43 Q78 66 67 96 Q51 111 34 91Z"/><path fill="#fff1e8" opacity=".45" d="M43 50 Q48 69 48 91 Q39 76 43 50Z"/></g>
+  <g class="tulip-head tulip-head-center"><path fill="url(#goldPetal)" d="M68 64 Q66 18 84 12 Q93 30 100 11 Q119 27 120 64 Q108 84 94 79 Q78 84 68 64Z"/><path fill="#ffe8a0" d="M83 63 Q79 29 91 17 Q95 39 97 62 Q102 34 113 20 Q121 46 108 68 Q95 82 83 63Z"/><path fill="#fff8d9" opacity=".5" d="M89 23 Q94 41 94 65 Q84 46 89 23Z"/></g>
+  <g class="tulip-head tulip-head-right"><path fill="url(#pinkLight)" d="M111 84 Q108 39 128 29 Q136 47 143 29 Q161 43 165 82 Q151 101 139 96 Q124 103 111 84Z"/><path fill="url(#pinkPetal)" d="M126 83 Q121 48 137 35 Q141 57 145 79 Q151 50 160 38 Q171 63 156 90 Q140 104 126 83Z"/><path fill="#fff1e8" opacity=".45" d="M136 41 Q142 60 141 84 Q131 65 136 41Z"/></g>
+  <g fill="#fff8ed" opacity=".8"><circle cx="28" cy="25" r="2"/><circle cx="172" cy="112" r="2.5"/><circle cx="20" cy="155" r="2"/></g>
+</svg></div>
+    <div class="intro-card">
+      <div class="intro-stamp">A LITTLE SURPRISE <span>♡</span></div>
+      <div class="gift-wrap" aria-hidden="true">
+        <div class="gift-bow"><i></i><i></i></div>
+        <div class="gift-lid"></div>
+        <div class="gift-box"><span>for you</span></div>
+        <div class="gift-spark spark-a">✦</div><div class="gift-spark spark-b">✧</div><div class="gift-spark spark-c">♡</div>
+      </div>
+      <p class="eyebrow">to my favorite person</p>
+      <h1 id="introTitle">I made a little<br><em>world for you.</em></h1>
+      <p class="intro-copy">A few memories, a few silly things, and a whole lot of love. Come take a look, baby.</p>
+      <button class="button button-primary" id="openSurprise">Open your surprise <span>♡</span></button>
+      <p class="tiny-note">best opened with your sound on</p>
+    </div>
+    <div class="intro-bottom">made with love, by your person <span>✿</span></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Back to top"><span class="brand-flower">✿</span><span>11 months <i>of us</i></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#story">our story</a><a href="#memories">memories</a><a href="#uno">uno</a><a href="#letter">your letter</a>
+    </nav>
+    <a class="header-date" href="#story"><span class="date-dot"></span> DEC 01, 2026</a>
+  </header>
+
+  <main id="home">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="pill-label"><span>✿</span> ELEVEN MONTHS TOGETHER <span>✿</span></div>
+        <p class="script-line">my babynakens,</p>
+        <h1>11 months of<br><em>choosing you.</em></h1>
+        <p class="hero-description">From one little <strong>yes</strong> in January to this beautiful almost-one-year story. I would still choose you, in every version of every day.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#story">Take a little walk with me <span>↓</span></a>
+          <span class="handwritten-note">one more month till one year!</span>
+        </div>
+        <div class="hero-stats">
+          <div><strong>11</strong><span>months of us</span></div><i></i><div><strong>01</strong><span>month to one year</span></div><i></i><div><strong>∞</strong><span>reasons to love you</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal reveal-delay-2">
+        <div class="hero-blob"></div>
+        <div class="hero-photo-wrap"><img src="assets/beach-memory.jpg" alt="A happy beach memory together"><span class="photo-tape"></span></div>
+        <div class="hero-caption"><span>my favorite view</span><strong>is still you ♡</strong></div>
+        <div class="hero-tulips" aria-hidden="true"><svg class="tulip-bouquet" viewBox="0 0 190 230" role="img" aria-label="A bouquet of pink and yellow tulips">
+  <defs>
+    <linearGradient id="pinkPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0e8"/><stop offset=".48" stop-color="#f48eaa"/><stop offset="1" stop-color="#c94f76"/></linearGradient>
+    <linearGradient id="pinkLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0df"/><stop offset=".55" stop-color="#f6a8b9"/><stop offset="1" stop-color="#db6688"/></linearGradient>
+    <linearGradient id="goldPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5bd"/><stop offset=".55" stop-color="#f8d16c"/><stop offset="1" stop-color="#d9a33c"/></linearGradient>
+    <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9c98a"/><stop offset="1" stop-color="#527b58"/></linearGradient>
+  </defs>
+  <g class="tulip-stems" fill="none" stroke="#6f9b70" stroke-width="4" stroke-linecap="round"><path d="M93 213 Q82 145 48 78"/><path d="M94 214 Q105 143 139 69"/><path d="M94 214 Q94 139 94 49"/></g>
+  <g class="tulip-leaves" fill="url(#leafGreen)"><path d="M91 190 Q35 184 28 132 Q72 139 91 190Z"/><path d="M98 178 Q147 169 160 119 Q119 129 98 178Z"/><path d="M89 205 Q53 211 47 181 Q75 180 89 205Z"/></g>
+  <g class="tulip-head tulip-head-left"><path fill="url(#pinkPetal)" d="M20 91 Q15 48 35 37 Q43 53 49 38 Q64 51 70 35 Q86 57 77 91 Q61 111 48 105 Q32 111 20 91Z"/><path fill="url(#pinkLight)" d="M34 91 Q29 55 44 43 Q48 67 53 88 Q57 57 68 43 Q78 66 67 96 Q51 111 34 91Z"/><path fill="#fff1e8" opacity=".45" d="M43 50 Q48 69 48 91 Q39 76 43 50Z"/></g>
+  <g class="tulip-head tulip-head-center"><path fill="url(#goldPetal)" d="M68 64 Q66 18 84 12 Q93 30 100 11 Q119 27 120 64 Q108 84 94 79 Q78 84 68 64Z"/><path fill="#ffe8a0" d="M83 63 Q79 29 91 17 Q95 39 97 62 Q102 34 113 20 Q121 46 108 68 Q95 82 83 63Z"/><path fill="#fff8d9" opacity=".5" d="M89 23 Q94 41 94 65 Q84 46 89 23Z"/></g>
+  <g class="tulip-head tulip-head-right"><path fill="url(#pinkLight)" d="M111 84 Q108 39 128 29 Q136 47 143 29 Q161 43 165 82 Q151 101 139 96 Q124 103 111 84Z"/><path fill="url(#pinkPetal)" d="M126 83 Q121 48 137 35 Q141 57 145 79 Q151 50 160 38 Q171 63 156 90 Q140 104 126 83Z"/><path fill="#fff1e8" opacity=".45" d="M136 41 Q142 60 141 84 Q131 65 136 41Z"/></g>
+  <g fill="#fff8ed" opacity=".8"><circle cx="28" cy="25" r="2"/><circle cx="172" cy="112" r="2.5"/><circle cx="20" cy="155" r="2"/></g>
+</svg></div>
+        <span class="hero-heart heart-one">♡</span><span class="hero-heart heart-two">✧</span><span class="hero-heart heart-three">♡</span>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+      <a class="scroll-cue" href="#story"><span></span> SCROLL TO OUR LITTLE STORY</a>
+    </section>
+
+    <section class="quote-band" aria-label="A little reminder">
+      <div class="quote-track"><span>YOU ARE MY FAVORITE HELLO</span><b>✿</b><span>MY SOFTEST PLACE TO LAND</span><b>♡</b><span>ELEVEN MONTHS, STILL YOU</span><b>✿</b><span>YOU ARE MY FAVORITE HELLO</span><b>♡</b></div>
+    </section>
+
+    <section class="story-section section-shell" id="story">
+      <div class="section-heading center reveal">
+        <p class="eyebrow"><span>01 / OUR LITTLE TIMELINE</span></p>
+        <h2>It started with <em>yes.</em></h2>
+        <p>January 2026 — the day you said yes to me. And somehow, one little word became my favorite story.</p>
+      </div>
+      <div class="timeline-wrap">
+        <div class="timeline-line"><span></span></div>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">JANUARY 2026 · THE BEGINNING</span><h3>The yes that started everything.</h3><p>The day you said yes. I didn't know every little thing waiting for us, but I knew I wanted to find out with you.</p><span class="timeline-doodle">♡</span></div><div class="timeline-pin"><span>01</span></div><div class="timeline-date">01 / THE DAY WE BEGAN</div></article>
+        <article class="timeline-item right reveal"><div class="timeline-card"><span class="timeline-month">FEBRUARY 2026</span><h3>Learning your little world.</h3><p>Another chapter of getting to know you, understanding you, and finding more reasons to stay close.</p></div><div class="timeline-pin"><span>02</span></div><div class="timeline-date">02 / GETTING CLOSER</div></article>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">MARCH 2026</span><h3>More than just the big days.</h3><p>The ordinary moments count, too. The talks, the laughs, and the small things that quietly become ours.</p></div><div class="timeline-pin"><span>03</span></div><div class="timeline-date">03 / LITTLE MOMENTS</div></article>
+        <article class="timeline-item right reveal"><div class="timeline-card"><span class="timeline-month">APRIL 2026</span><h3>Growing side by side.</h3><p>Still learning, still adjusting, still choosing to understand each other a little better.</p></div><div class="timeline-pin"><span>04</span></div><div class="timeline-date">04 / GROWING TOGETHER</div></article>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">MAY 2026</span><h3>My favorite kind of company.</h3><p>Some days don't need a grand plan. Being with you already makes them worth remembering.</p></div><div class="timeline-pin"><span>05</span></div><div class="timeline-date">05 / JUST US</div></article>
+        <article class="timeline-item right reveal"><div class="timeline-card"><span class="timeline-month">JUNE 2026</span><h3>Through the changing days.</h3><p>Not every day is perfect, but I'm grateful we keep finding our way back to each other.</p></div><div class="timeline-pin"><span>06</span></div><div class="timeline-date">06 / STILL CHOOSING</div></article>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">JULY 2026</span><h3>A little more of forever.</h3><p>One more month of memories, lessons, and tiny reasons why you're still my person.</p></div><div class="timeline-pin"><span>07</span></div><div class="timeline-date">07 / OUR LITTLE WORLD</div></article>
+        <article class="timeline-item right reveal"><div class="timeline-card"><span class="timeline-month">AUGUST 2026</span><h3>Making room for every version.</h3><p>I want to keep knowing you — the happy you, the tired you, the silly you, and every you in between.</p></div><div class="timeline-pin"><span>08</span></div><div class="timeline-date">08 / EVERY VERSION</div></article>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">SEPTEMBER 2026</span><h3>Still my favorite notification.</h3><p>Even in busy days, a little moment with you can make everything feel lighter.</p></div><div class="timeline-pin"><span>09</span></div><div class="timeline-date">09 / A LITTLE HAPPINESS</div></article>
+        <article class="timeline-item right reveal"><div class="timeline-card"><span class="timeline-month">OCTOBER 2026</span><h3>New memories to keep.</h3><p>A month that gave us another set of pictures, laughs, and stories to look back on.</p></div><div class="timeline-pin"><span>10</span></div><div class="timeline-date">10 / MORE MEMORIES</div></article>
+        <article class="timeline-item left reveal"><div class="timeline-card"><span class="timeline-month">NOVEMBER 2026</span><h3>Eleven months, and counting.</h3><p>We made it through another chapter. I'm proud of us, and I'm thankful you're still right here.</p></div><div class="timeline-pin"><span>11</span></div><div class="timeline-date">11 / ALMOST ONE YEAR</div></article>
+        <article class="timeline-item right final-timeline reveal"><div class="timeline-card"><span class="timeline-month">DECEMBER 01, 2026 · TODAY</span><h3>Our 11th monthsary. ♡</h3><p>One month left before our first anniversary. The story is still being written, and my favorite part is that you're in it.</p><span class="timeline-doodle">✿</span></div><div class="timeline-pin"><span>♡</span></div><div class="timeline-date">12 / ONE MONTH TO ONE YEAR</div></article>
+      </div>
+      <p class="timeline-footnote">Some months hold a thousand stories. These little notes are for the chapters we've shared — and the ones still waiting for us.</p>
+    </section>
+
+    <section class="memories-section" id="memories">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span>02 / LITTLE MOMENTS, BIG FEELINGS</span></p>
+          <h2>Our memory <em>corner.</em></h2>
+          <p>Not just pictures. Tiny pieces of days I wish I could visit again.</p>
+        </div>
+        <div class="memory-grid">
+          <button class="memory-card memory-large reveal" data-full="assets/sunset-memory.jpg" data-caption="A sky full of color, and my favorite person beside me."><img src="assets/sunset-memory.jpg" alt="The two of you together at sunset"><span class="memory-label">golden hour ♡</span><span class="memory-open">↗</span></button>
+          <button class="memory-card memory-tall reveal reveal-delay-1" data-full="assets/couple-selfie.jpg" data-caption="One of the little moments I want to keep."><img src="assets/couple-selfie.jpg" alt="A close couple selfie"><span class="memory-label">my favorite human</span><span class="memory-open">↗</span></button>
+          <button class="memory-card memory-wide reveal" data-full="assets/day-out.jpg" data-caption="A random day becomes a favorite when it's with you."><img src="assets/day-out.jpg" alt="A fun day out together"><span class="memory-label">a day with you</span><span class="memory-open">↗</span></button>
+          <button class="memory-card memory-square reveal reveal-delay-1" data-full="assets/night-memory.jpg" data-caption="A little night, a little laugh, a lot of us."><img src="assets/night-memory.jpg" alt="A night-time couple selfie"><span class="memory-label">night-out memories</span><span class="memory-open">↗</span></button>
+          <button class="memory-card memory-square reveal" data-full="assets/couple-cozy.jpg" data-caption="A simple photo, a special person."><img src="assets/couple-cozy.jpg" alt="The two of you smiling together"><span class="memory-label">just because ♡</span><span class="memory-open">↗</span></button>
+          <button class="memory-card memory-wide reveal reveal-delay-1" data-full="assets/beach-memory.jpg" data-caption="A beach day I get to remember with you."><img src="assets/beach-memory.jpg" alt="A beach memory together"><span class="memory-label">wish we could rewind</span><span class="memory-open">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="halloween-section section-shell">
+      <div class="halloween-card reveal">
+        <div class="halloween-image-wrap"><span class="halloween-sticker">A RECENT FAVORITE ✦</span><img src="assets/halloween-photobooth.jpg" alt="Your Halloween photobooth photo strip"><span class="image-caption">halloween 2026</span></div>
+        <div class="halloween-copy">
+          <p class="eyebrow">03 / THE HALLOWEEN CHAPTER</p>
+          <h2>Our little<br><em>Halloween date.</em></h2>
+          <p>I really do appreciate celebrating Halloween with you, especially while you were putting makeup on me. We had so much fun that day, and seeing Uno sleeping so cutely that night made it even more special. We were so happy.</p>
+          <div class="halloween-sign">one for the scrapbook <span>♡</span></div>
+          <div class="halloween-doodle">✿</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="uno-section" id="uno">
+      <div class="section-shell uno-layout">
+        <div class="uno-copy reveal">
+          <p class="eyebrow"><span>04 / OUR FIRST LITTLE CAT</span></p>
+          <h2>Everybody say<br><em>hi to Uno.</em></h2>
+          <p class="uno-lead">Our black cutie patootie. The first cat we have, and still growing into the tiniest boss of the house.</p>
+          <div class="uno-note"><span class="uno-paw">🐾</span><p>He may be small, but he has already secured a very big place in our little family.</p></div>
+          <figure class="uno-kitten-then"><img src="assets/uno-cozy.jpg" alt="Uno as a tiny kitten tucked into a soft blanket"><figcaption>tiny Uno, big personality ♡</figcaption></figure>
+          <span class="uno-scribble">certified cutie patootie</span>
+        </div>
+        <div class="uno-media reveal reveal-delay-1">
+          <div class="uno-video-frame">
+            <div class="video-topline"><span><i></i> UNO CAM</span><span>LIVE FROM NAP TIME</span></div>
+            <video id="unoVideo" autoplay muted loop playsinline preload="metadata" poster="assets/uno-portrait.jpg" aria-label="Uno sleeping peacefully">
+              <source src="assets/uno-sleeping.mp4" type="video/mp4">
+              Your browser does not support embedded videos.
+            </video>
+            <div class="video-caption"><span>currently doing important cat things</span><b>zzz… ♡</b></div>
+          </div>
+          <div class="uno-side-photo"><img src="assets/uno-portrait.jpg" alt="Uno looking at the camera"><span>the handsome one</span></div>
+          <span class="uno-star">✦</span>
+        </div>
+      </div>
+      <div class="uno-bottom-marquee"><span>NAP TIME IS IMPORTANT</span><b>🐾</b><span>UNO LOVES YOU</span><b>♡</b><span>NAP TIME IS IMPORTANT</span><b>🐾</b><span>UNO LOVES YOU</span></div>
+    </section>
+
+    <section class="reasons-section section-shell">
+      <div class="section-heading center reveal">
+        <p class="eyebrow"><span>05 / A LITTLE SOMETHING EXTRA</span></p>
+        <h2>11 tiny reasons <em>to smile.</em></h2>
+        <p>Tap the little hearts. I saved a few reminders for you.</p>
+      </div>
+      <div class="reason-area reveal">
+        <div class="reason-jar" aria-hidden="true"><div class="jar-lid"></div><div class="jar-glass"><span>♡</span><span>✿</span><span>♡</span><span>✧</span><span>♡</span></div><div class="jar-ribbon">for my baby</div></div>
+        <div class="reason-list" id="reasonList">
+          <button class="reason-chip" data-reason="Your laugh makes ordinary days feel lighter."><span>01</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="I admire how you keep going, even when things get difficult."><span>02</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="I love getting to know every version of you."><span>03</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="Your effort means more to me than you know."><span>04</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="Even the silly little moments become memories with you."><span>05</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="You make me want to become better, without asking me to be anyone else."><span>06</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="I am proud of you — for the big wins and the small ones."><span>07</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="I love that we can be serious one minute and chaotic the next. HAHAHA."><span>08</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="I want to keep making new memories with you."><span>09</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="You are enough for me, exactly as you are."><span>10</span> tap for a reason <b>♡</b></button>
+          <button class="reason-chip" data-reason="After eleven months, my heart still says: ikaw gihapon."><span>11</span> tap for a reason <b>♡</b></button>
+        </div>
+      </div>
+      <p class="reason-counter" id="reasonCounter">0 / 11 little reminders opened</p>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter-bg-flower letter-flower-one" aria-hidden="true">✿</div><div class="letter-bg-flower letter-flower-two" aria-hidden="true">✿</div>
+      <div class="section-shell letter-shell">
+        <div class="section-heading center reveal">
+          <p class="eyebrow"><span>06 / FROM MY HEART TO YOURS</span></p>
+          <h2>A letter for <em>my baby.</em></h2>
+          <p>Take your time reading this one. Every word is yours.</p>
+        </div>
+        <div class="letter-envelope reveal">
+          <div class="envelope-flap"></div>
+          <div class="letter-paper">
+            <div class="letter-top"><span>DECEMBER 01, 2026</span><span>♡ 11TH MONTHSARY ♡</span></div>
+            <div class="letter-body">
+              <p>Hallo baby! Happy happy monthsary nanatin omg!! This is it pancit 11th month omg wow we have survived gyud for the past months nga mga challenges that gave us strength gyud to keep going and now we both are here na gyud ay im so happy babyyy!!!</p>
+              <p>First of all baby I want to thank you for being there saken always like sa tanan, for supporting me, and for staying right beside me always ay. I really do appreciate your effort para saken for not giving up sakoa even if sakit kos ulo nimo always HAHAHAHA.</p>
+              <p>I wish you the very best sa imong academic and i am here always sa imong side to help you if you need help baby okayyuu?? I am very proud of you for being a strong independent woman 💪💪💪 despite big challenges coming sau, you always managed to overcome them like fr i am really proud of you for being you and for staying strong gyud.</p>
+              <p>I am very proud of you magamay or madako mana sya nga butang imong na achieved sa life, you deserve me and I deserve you and don’t think negative nga di taka deserve kay less ka or what sa imong panan aw kay you are doing great for being you ra gyud and dont think nga you’re less sakoa kay you’re enough na gyud sakoa like very enough na gyud you have changed a lot for me and for that, I am very proud of you on trying to love me the way you do, from different selves you have thrown away, i am really proud of you for changing for me baby!🥹🥹🥹</p>
+              <p>I love you so much baby. I will love you for every different version of yourself, every time, every places, ANYTHING and EVERYTHING, BABY!!</p>
+              <p class="letter-signoff">I love you for the rest of my life<br><strong>MY BABY &gt; SHANE ROSE DIONSAY VELASCO - AKA - BABYNAKENSSSSS😘😘😘😘😘😘🫵🫵🫵🫵🫵</strong></p>
+            </div>
+            <div class="letter-footer"><span>always your person,</span><span class="signature">♡ yours, always</span></div>
+          </div>
+          <div class="letter-seal">♡</div>
+        </div>
+        <div class="letter-bottom-note reveal">P.S. I hope you know how loved you are. Always. <span>✿</span></div>
+      </div>
+    </section>
+
+    <section class="joke-section section-shell">
+      <div class="joke-card reveal">
+        <span class="joke-sparkle">✧</span><p class="eyebrow">A VERY IMPORTANT ANNOUNCEMENT</p>
+        <h2>Sorry baby, walay flowers…</h2>
+        <p class="joke-main">hinay panagat oopx kani ray afford sakong 20 petot HAHAHAHA</p>
+        <div class="joke-flower-row" aria-hidden="true"><span>✿</span><span>✿</span><span>✿</span></div>
+        <p class="joke-after">BUT I MADE YOU A WHOLE WEBSITE, SO PLEASE RATE MY EFFORT 11/10.</p>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-tulips" aria-hidden="true"><svg class="tulip-bouquet" viewBox="0 0 190 230" role="img" aria-label="A bouquet of pink and yellow tulips">
+  <defs>
+    <linearGradient id="pinkPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0e8"/><stop offset=".48" stop-color="#f48eaa"/><stop offset="1" stop-color="#c94f76"/></linearGradient>
+    <linearGradient id="pinkLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0df"/><stop offset=".55" stop-color="#f6a8b9"/><stop offset="1" stop-color="#db6688"/></linearGradient>
+    <linearGradient id="goldPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5bd"/><stop offset=".55" stop-color="#f8d16c"/><stop offset="1" stop-color="#d9a33c"/></linearGradient>
+    <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9c98a"/><stop offset="1" stop-color="#527b58"/></linearGradient>
+  </defs>
+  <g class="tulip-stems" fill="none" stroke="#6f9b70" stroke-width="4" stroke-linecap="round"><path d="M93 213 Q82 145 48 78"/><path d="M94 214 Q105 143 139 69"/><path d="M94 214 Q94 139 94 49"/></g>
+  <g class="tulip-leaves" fill="url(#leafGreen)"><path d="M91 190 Q35 184 28 132 Q72 139 91 190Z"/><path d="M98 178 Q147 169 160 119 Q119 129 98 178Z"/><path d="M89 205 Q53 211 47 181 Q75 180 89 205Z"/></g>
+  <g class="tulip-head tulip-head-left"><path fill="url(#pinkPetal)" d="M20 91 Q15 48 35 37 Q43 53 49 38 Q64 51 70 35 Q86 57 77 91 Q61 111 48 105 Q32 111 20 91Z"/><path fill="url(#pinkLight)" d="M34 91 Q29 55 44 43 Q48 67 53 88 Q57 57 68 43 Q78 66 67 96 Q51 111 34 91Z"/><path fill="#fff1e8" opacity=".45" d="M43 50 Q48 69 48 91 Q39 76 43 50Z"/></g>
+  <g class="tulip-head tulip-head-center"><path fill="url(#goldPetal)" d="M68 64 Q66 18 84 12 Q93 30 100 11 Q119 27 120 64 Q108 84 94 79 Q78 84 68 64Z"/><path fill="#ffe8a0" d="M83 63 Q79 29 91 17 Q95 39 97 62 Q102 34 113 20 Q121 46 108 68 Q95 82 83 63Z"/><path fill="#fff8d9" opacity=".5" d="M89 23 Q94 41 94 65 Q84 46 89 23Z"/></g>
+  <g class="tulip-head tulip-head-right"><path fill="url(#pinkLight)" d="M111 84 Q108 39 128 29 Q136 47 143 29 Q161 43 165 82 Q151 101 139 96 Q124 103 111 84Z"/><path fill="url(#pinkPetal)" d="M126 83 Q121 48 137 35 Q141 57 145 79 Q151 50 160 38 Q171 63 156 90 Q140 104 126 83Z"/><path fill="#fff1e8" opacity=".45" d="M136 41 Q142 60 141 84 Q131 65 136 41Z"/></g>
+  <g fill="#fff8ed" opacity=".8"><circle cx="28" cy="25" r="2"/><circle cx="172" cy="112" r="2.5"/><circle cx="20" cy="155" r="2"/></g>
+</svg></div>
+      <div class="final-content reveal">
+        <p class="eyebrow">UNTIL OUR NEXT CHAPTER</p>
+        <h2>One month closer<br>to <em>our first year.</em></h2>
+        <p>Thank you for being my favorite part of this story. Here's to more dates, more laughs, more lessons, more Uno moments, and more days of choosing each other.</p>
+        <div class="final-date">DECEMBER 01, 2026 <span>♡</span> 11 MONTHS OF US</div>
+        <div class="final-signature">I love you, baby. <span>∞</span></div>
+        <a class="back-top" href="#home">back to the top ↑</a>
+      </div>
+      <div class="final-bottom">made with all my love · for shane rose · 2026</div>
+    </section>
+  </main>
+
+  <div class="music-dock" id="musicDock">
+    <button class="music-button" id="musicToggle" aria-label="Play or pause background music"><span class="music-icon">♫</span><span class="music-copy"><strong>our song</strong><small>Libu-Libong Buwan · Kyle Raphael</small></span><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+    <a class="music-link" href="https://www.youtube.com/watch?v=MVrPhW8933U" target="_blank" rel="noopener noreferrer" aria-label="Open the official music video">↗</a>
+  </div>
+  <audio id="ourSong" loop preload="none"><source src="assets/libu-libong-buwan.mp3" type="audio/mpeg"></audio>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

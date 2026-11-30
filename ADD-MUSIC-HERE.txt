@@ -1,0 +1,5 @@
+Place your licensed/authorized MP3 copy of “Libu-Libong Buwan (Uuwian)” by Kyle Raphael in this folder and name it exactly:
+
+libu-libong-buwan.mp3
+
+The website's opening button starts the music after the visitor taps it.
